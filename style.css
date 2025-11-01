@@ -1,0 +1,226 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    cursor: default;
+    font-family: sans-serif;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+}
+
+.body {
+    align-items: center;
+    padding: 150px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.background {
+    position: fixed;
+    z-index: -1;
+    top: 0;
+    left: 0;
+}
+
+video {
+    min-height: 100%;
+    min-width: 100%;
+    position: fixed;
+    top: 0;
+}
+
+.logo {
+    width: 200px;
+    height: auto;
+}
+
+.contato {
+    color: white;
+    background-color: #c51111;
+    border-radius: 4px;
+    border: none;
+    height: 50px;
+    width: 200px;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-top: 30px;
+    transition: 0.5s;
+}
+
+.contato:hover {
+    background-color: #a00e0e;
+}
+
+.contato:active {
+    background-color: #7a0a0a;
+    transition: 0.2s;
+}
+
+.principal {
+    width: 50%;
+}
+
+.bros {
+    height: 400px;
+    width: auto;
+}
+
+p {
+    color: white
+}
+
+.mascara {
+    position: fixed;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10,12,16, 0.99) 85%); 
+}
+
+footer img {
+    height: 60px;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    cursor: pointer;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 20px 0 0 20px;
+}
+
+.icon {
+    height: 80px;
+    cursor: pointer;
+
+}
+
+.nav {
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 20px;
+    padding-right: 20px;
+    transition: 0.5s;
+}
+
+.nav:hover {
+    color: #c51111;
+    font-size: 24px;
+}
+
+.nav:active {
+    color: #7a0a0a;
+    transition: 0.2s;
+}
+
+.fale-conosco {
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 30%;
+    left: -320px;
+    padding: 20px;
+    border-radius: 5px;
+    gap: 20px;
+    z-index: 1;
+    transition: left 0.5s ease-in-out;
+}
+
+input {
+    height: 40px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    padding-left: 5px;
+    outline-color: #c51111;
+}
+
+textarea {
+    height: 100px;
+    width: 270px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    padding-left: 5px;
+    padding-top: 7px;
+    outline-color: #c51111;
+}
+
+.background_formulario {
+    visibility: hidden;
+    position: fixed;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10,12,16, 0.99) 85%);
+    transition: visibility 0.7s ease-in-out; 
+}
+
+@media(max-width: 1000px){
+    p {
+        display: none;
+    }
+
+    .body {
+        flex-direction: column;
+        padding: 25px;
+        padding-top: 75px;
+        margin: 0;
+    }
+
+    .principal {
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-items: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .contato {
+        margin-bottom: 35px;
+        border-radius: 15px;
+        font-size: 14px;
+        width: 170px;
+        height: 40px;
+    }
+
+    .logo {
+        width: 80%;
+    }
+
+    header img{
+        display: none;
+    }
+
+    header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 25px 0 0 0;
+        margin: 10px;
+        gap: 0;
+        
+    }
+
+    .nav {
+        font-size: 16px;
+        margin: 0;
+        padding: 0;
+        margin-left: 10px;
+    }
+
+    nav {
+        padding: 0;
+        margin: 0;
+    }
+}

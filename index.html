@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Mario Bros - Encanadores</title>
+</head>
+<body>
+    <header>
+        <a href="https://supermarioplay.com/fullscreen" target="_blank"><img src="assets/icon.png.png" alt="mario" class="icon"></a>
+        <nav>
+            <a class="nav" href="#">Home</a>
+            <a onclick="mostrarForm()" class="nav" href="#">Fale Comosco</a>
+            <a class="nav" href="#">Nossos Serviços</a>
+        </nav>
+    </header>
+
+    <main class="body">
+        <section class="principal">
+            <img class="logo" src="assets/logo.png.png" alt="Logo do Mario">
+            <p>Encanadores Mario e luigi - Resolvendo Seu Problemas Com Estilo</p>
+            <p>Você já se encontrou em uma situção de emergência com encanamento? Vazamento inesperado, canos entupidos ou torneiras que não param de pingar? Não se preocupe, porque estamos aqui para salvar o dia! Apresentamos para vocês os encanadores mais famosos do Reino dos Cogumelos - Mario e luigi!</p>
+            <button onclick="mostrarForm()" class="contato">Entre em contato</button>
+        </section>
+
+        <section>
+            <img class="bros" src="./assets/mario.png.png" alt="Mario e Luigi">
+        </section>
+    </main>
+
+    <footer>
+        <a href="https://wa.me/65999791205" target="_blank"> <!-- seu link de numero aqui --> 
+            <img class="footer" src="assets/logo.wpp.png" alt="Link para o whatsapp">
+        </a>
+    </footer>
+    
+
+    <div class="background">
+        <video src="./assets/video.mp4.mp4" autoplay muted loop></video>
+        <div class="mascara"></div>
+    </div>
+
+    <form class="fale-conosco" 
+        action="https://formcarry.com/s/d1D_J39wuUu" 
+        method="POST" 
+        enctype="multipart/form-data">
+        <input type="text" name="nome" placeholder="Ex: João" required autofocus autocomplete="additional-name">
+        <input type="tel" name="telefone" placeholder="Ex: (99) 99999-9999" required autocomplete="tel-national">
+        <textarea name="Duvidas" placeholder="Digite o seu problema aqui"></textarea>
+        <button type="submit" class="contato button">Pedir Orçamento</button>
+    </form>
+    <div class="background_formulario" onclick="esconderForm()"></div>
+
+</body>
+<script src="script.js"></script>
+</html>
